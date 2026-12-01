@@ -8,41 +8,41 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <style>
     :root {
-      /* Muskoka Cottage Wood & Lake Palette */
-      --pine-green: #1B3B2B;
-      --pine-green-dark: #0F2319;
-      --pine-green-glow: rgba(27, 59, 43, 0.4);
-      --muskoka-lake: #1C3144;
-      --muskoka-lake-light: #2A475E;
-      --granite-rock: #3E444C;
-      --oak-bark: #8B5E3C;
-      --sunset-amber: #D97706;
-      --sunset-amber-glow: rgba(217, 119, 6, 0.25);
+      /* Christmas Pine, Crimson & Champagne Gold Palette */
+      --pine-green: #14532D;
+      --pine-green-dark: #052E16;
+      --pine-green-glow: rgba(20, 83, 45, 0.48);
+      --muskoka-lake: #991B1B;
+      --muskoka-lake-light: #B91C1C;
+      --granite-rock: #334155;
+      --oak-bark: #7F1D1D;
+      --sunset-amber: #F59E0B;
+      --sunset-amber-glow: rgba(245, 158, 11, 0.32);
       
-      /* Toronto Urban Metallic Accents */
-      --cn-silver: #E2E8F0;
-      --bay-street-blue: #2563EB;
-      --toronto-gold: #F59E0B;
-      --urban-concrete: #1E293B;
+      /* Holiday Metallic & Candy Accents */
+      --cn-silver: #F8FAFC;
+      --bay-street-blue: #DC2626;
+      --toronto-gold: #FBBF24;
+      --urban-concrete: #1C1917;
       
-      /* Dark Theme Muskoka Shield Backgrounds */
-      --bg-deep: #0B1017;
-      --bg-panel: rgba(18, 26, 36, 0.82);
-      --bg-card: rgba(24, 35, 48, 0.88);
-      --glass-border: rgba(226, 232, 240, 0.12);
-      --glass-border-green: rgba(27, 59, 43, 0.45);
-      --glass-border-amber: rgba(217, 119, 6, 0.35);
+      /* Dark Theme Winter Night Backgrounds */
+      --bg-deep: #070E0B;
+      --bg-panel: rgba(15, 28, 22, 0.85);
+      --bg-card: rgba(20, 36, 28, 0.9);
+      --glass-border: rgba(254, 243, 199, 0.14);
+      --glass-border-green: rgba(22, 101, 52, 0.55);
+      --glass-border-amber: rgba(245, 158, 11, 0.42);
       
       /* Text & Accents */
-      --text-main: #F8FAFC;
-      --text-dim: #94A3B8;
-      --text-muted: #64748B;
+      --text-main: #FFFBEB;
+      --text-dim: #CBD5E1;
+      --text-muted: #94A3B8;
       --green: #10B981;
-      --blue: #3B82F6;
+      --blue: #EF4444;
       
-      --shadow: 0 16px 40px rgba(0, 0, 0, 0.6);
-      --shadow-green: 0 10px 32px rgba(27, 59, 43, 0.35);
-      --shadow-amber: 0 10px 32px rgba(217, 119, 6, 0.25);
+      --shadow: 0 16px 40px rgba(0, 0, 0, 0.68);
+      --shadow-green: 0 10px 32px rgba(20, 83, 45, 0.45);
+      --shadow-amber: 0 10px 32px rgba(220, 38, 38, 0.32);
       --radius: 16px;
     }
 
@@ -54,12 +54,20 @@
       min-height: 100vh;
       line-height: 1.5;
       -webkit-text-size-adjust: 100%;
-      /* Muskoka Pine Forest, Granite Shield & Lake Twilight Gradient */
+      /* Winter Evergreen, Festive Crimson & Falling Snowfall Gradient */
       background-image: 
-        radial-gradient(circle at 15% 15%, rgba(27, 59, 43, 0.22) 0%, transparent 45%),
-        radial-gradient(circle at 85% 75%, rgba(37, 99, 235, 0.12) 0%, transparent 45%),
-        radial-gradient(circle at 50% 50%, rgba(217, 119, 6, 0.08) 0%, transparent 65%),
-        linear-gradient(to bottom, rgba(11, 16, 23, 0.94), rgba(11, 16, 23, 0.98));
+        radial-gradient(2px 2px at 12% 18%, rgba(255, 255, 255, 0.75) 50%, transparent 100%),
+        radial-gradient(2px 2px at 28% 42%, rgba(254, 243, 199, 0.65) 50%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 45% 12%, rgba(255, 255, 255, 0.8) 50%, transparent 100%),
+        radial-gradient(2.5px 2.5px at 67% 31%, rgba(255, 255, 255, 0.7) 50%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 82% 22%, rgba(254, 243, 199, 0.75) 50%, transparent 100%),
+        radial-gradient(2px 2px at 91% 58%, rgba(255, 255, 255, 0.65) 50%, transparent 100%),
+        radial-gradient(2px 2px at 19% 74%, rgba(255, 255, 255, 0.7) 50%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 54% 81%, rgba(254, 243, 199, 0.6) 50%, transparent 100%),
+        radial-gradient(circle at 15% 15%, rgba(20, 83, 45, 0.34) 0%, transparent 45%),
+        radial-gradient(circle at 85% 75%, rgba(185, 28, 28, 0.24) 0%, transparent 45%),
+        radial-gradient(circle at 50% 50%, rgba(245, 158, 11, 0.1) 0%, transparent 65%),
+        linear-gradient(to bottom, rgba(7, 14, 11, 0.92), rgba(10, 18, 14, 0.97));
       background-attachment: fixed;
     }
 
@@ -74,7 +82,7 @@
     /* Desktop Viewport Control Toolbar */
     .desktop-control-bar {
       display: none;
-      background: #06090E;
+      background: #040907;
       color: var(--text-dim);
       padding: 8px 24px;
       font-size: 0.78rem;
@@ -91,7 +99,7 @@
     }
     .desktop-control-bar input[type="range"] {
       width: 140px;
-      accent-color: var(--pine-green);
+      accent-color: #DC2626;
       cursor: pointer;
     }
     @media (min-width: 768px) {
@@ -100,15 +108,33 @@
 
     /* Header & Navigation */
     header {
-      background: rgba(15, 23, 34, 0.9);
+      background: linear-gradient(180deg, rgba(16, 32, 24, 0.94), rgba(24, 14, 16, 0.92));
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--glass-border-amber);
+      border-bottom: 2px solid var(--sunset-amber);
+      box-shadow: 0 6px 32px rgba(0, 0, 0, 0.55), 0 2px 16px rgba(220, 38, 38, 0.2);
       padding: 14px 20px;
-      box-shadow: 0 6px 32px rgba(0, 0, 0, 0.5);
       position: sticky;
       top: 0;
       z-index: 100;
+    }
+    header::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -4px;
+      height: 3px;
+      background: repeating-linear-gradient(
+        90deg,
+        #DC2626 0px,
+        #DC2626 14px,
+        #F8FAFC 14px,
+        #F8FAFC 28px,
+        #15803D 28px,
+        #15803D 42px
+      );
+      opacity: 0.85;
     }
     .header-inner {
       max-width: 1240px;
@@ -131,47 +157,47 @@
     }
     .logo-icon {
       width: 46px; height: 46px;
-      background: linear-gradient(135deg, var(--pine-green), var(--pine-green-dark));
-      border: 1px solid rgba(245, 158, 11, 0.4);
+      background: linear-gradient(135deg, #B91C1C, #14532D);
+      border: 1.5px solid rgba(251, 191, 36, 0.65);
       border-radius: 12px;
       display: grid;
       place-items: center;
       font-family: 'Cabinet Grotesk', sans-serif;
       font-weight: 900;
-      color: #fff;
+      color: #FFFBEB;
       font-size: 1.1rem;
-      box-shadow: var(--shadow-green);
+      box-shadow: 0 0 18px rgba(220, 38, 38, 0.4), var(--shadow-green);
       flex-shrink: 0;
       position: relative;
       overflow: hidden;
     }
     .logo-icon::after {
-      content: '🌲';
+      content: '🎄';
       position: absolute;
-      font-size: 1.3rem;
-      opacity: 0.2;
-      right: -3px;
-      bottom: -5px;
+      font-size: 1.25rem;
+      opacity: 0.28;
+      right: -2px;
+      bottom: -4px;
     }
     .logo h1 {
       font-family: 'Cabinet Grotesk', sans-serif;
       font-size: 1.6rem;
       font-weight: 900;
       letter-spacing: 0.5px;
-      color: #fff;
+      color: #FFFBEB;
       display: flex;
       align-items: center;
       gap: 8px;
     }
     .logo h1 span.toronto-accent {
       color: var(--sunset-amber);
-      font-size: 1.1rem;
-      text-shadow: 0 0 10px var(--sunset-amber-glow);
+      font-size: 1.15rem;
+      text-shadow: 0 0 12px rgba(251, 191, 36, 0.65);
     }
     .logo span.subtag {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.68rem;
-      color: var(--sunset-amber);
+      color: #FCD34D;
       letter-spacing: 1.5px;
       text-transform: uppercase;
       display: block;
@@ -186,7 +212,7 @@
     }
     nav::-webkit-scrollbar { display: none; }
     nav button {
-      background: rgba(255, 255, 255, 0.04);
+      background: rgba(255, 255, 255, 0.05);
       border: 1px solid var(--glass-border);
       color: var(--text-main);
       padding: 9px 16px;
@@ -202,15 +228,15 @@
       gap: 8px;
     }
     nav button:hover {
-      background: rgba(217, 119, 6, 0.15);
-      border-color: rgba(217, 119, 6, 0.4);
+      background: rgba(220, 38, 38, 0.22);
+      border-color: rgba(251, 191, 36, 0.5);
       color: #fff;
     }
     nav button.active {
-      background: linear-gradient(135deg, var(--pine-green), var(--muskoka-lake));
-      color: #fff;
-      border-color: var(--sunset-amber);
-      box-shadow: var(--shadow-green);
+      background: linear-gradient(135deg, #B91C1C, #14532D);
+      color: #FFFBEB;
+      border-color: #FBBF24;
+      box-shadow: 0 6px 20px rgba(220, 38, 38, 0.35);
     }
 
     main {
@@ -243,23 +269,23 @@
       outline: none;
       transition: all 0.2s ease;
       min-height: 48px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
     }
     @media (min-width: 640px) {
       .controls input, .controls select { flex: 1; min-width: 170px; }
     }
     .controls input:focus, .controls select:focus {
-      border-color: var(--sunset-amber);
-      box-shadow: 0 0 0 3px var(--sunset-amber-glow);
-      background: rgba(30, 44, 60, 0.95);
+      border-color: #FBBF24;
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.28);
+      background: rgba(24, 44, 34, 0.96);
     }
-    .controls select option { background: #121A24; color: white; }
+    .controls select option { background: #0E1D16; color: white; }
 
     .stats-bar {
-      background: var(--bg-panel);
+      background: linear-gradient(90deg, rgba(20, 83, 45, 0.35), rgba(153, 27, 27, 0.25));
       backdrop-filter: blur(12px);
-      border: 1px solid var(--glass-border);
-      border-left: 4px solid var(--sunset-amber);
+      border: 1px solid var(--glass-border-amber);
+      border-left: 4px solid #DC2626;
       border-radius: var(--radius);
       padding: 12px 20px;
       box-shadow: var(--shadow);
@@ -273,9 +299,9 @@
     @media (min-width: 520px) {
       .stats-bar { flex-direction: row; flex-wrap: wrap; gap: 20px; align-items: center; }
     }
-    .stats-bar strong { color: var(--sunset-amber); font-family: 'JetBrains Mono', monospace; font-size: 0.9rem; }
+    .stats-bar strong { color: #FBBF24; font-family: 'JetBrains Mono', monospace; font-size: 0.9rem; }
 
-    /* Grid Layout & Muskoka-Toronto Cards */
+    /* Grid Layout & Christmas Cards */
     .grid {
       display: grid;
       grid-template-columns: 1fr;
@@ -287,7 +313,7 @@
     .card {
       background: var(--bg-card);
       backdrop-filter: blur(16px);
-      border: 1px solid var(--glass-border);
+      border: 1px solid rgba(254, 243, 199, 0.14);
       border-radius: var(--radius);
       box-shadow: var(--shadow);
       overflow: hidden;
@@ -297,13 +323,13 @@
       position: relative;
     }
     .card:hover {
-      border-color: rgba(217, 119, 6, 0.45);
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.7), 0 0 20px rgba(217, 119, 6, 0.15);
+      border-color: rgba(251, 191, 36, 0.55);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.75), 0 0 22px rgba(220, 38, 38, 0.24);
       transform: translateY(-3px);
     }
     .card-header {
-      background: linear-gradient(135deg, rgba(27, 59, 43, 0.35), rgba(37, 99, 235, 0.18));
-      border-bottom: 1px solid var(--glass-border);
+      background: linear-gradient(135deg, rgba(20, 83, 45, 0.55), rgba(153, 27, 27, 0.38));
+      border-bottom: 1px solid rgba(251, 191, 36, 0.25);
       padding: 16px 18px;
       display: flex;
       justify-content: space-between;
@@ -313,13 +339,13 @@
     .card-header h3 {
       font-size: 1.25rem;
       font-weight: 800;
-      color: #fff;
+      color: #FFFBEB;
       font-family: 'Cabinet Grotesk', sans-serif;
       letter-spacing: 0.3px;
     }
     .card-header .prov {
       font-size: 0.78rem;
-      color: var(--sunset-amber);
+      color: #FCD34D;
       margin-top: 3px;
       font-weight: 600;
       display: flex;
@@ -327,8 +353,8 @@
       gap: 5px;
     }
     .remember-btn {
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid var(--glass-border);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(251, 191, 36, 0.3);
       color: var(--text-dim);
       width: 40px; height: 40px;
       border-radius: 50%;
@@ -340,16 +366,16 @@
       flex-shrink: 0;
     }
     .remember-btn:hover {
-      background: rgba(217, 119, 6, 0.2);
-      border-color: var(--sunset-amber);
-      color: var(--sunset-amber);
+      background: rgba(220, 38, 38, 0.28);
+      border-color: #FBBF24;
+      color: #FBBF24;
       transform: scale(1.08);
     }
     .remember-btn.remembered {
-      background: linear-gradient(135deg, var(--pine-green), var(--sunset-amber));
+      background: linear-gradient(135deg, #DC2626, #15803D);
       color: #fff;
-      border-color: rgba(255, 255, 255, 0.4);
-      box-shadow: var(--shadow-amber);
+      border-color: #FDE68A;
+      box-shadow: 0 0 16px rgba(251, 191, 36, 0.45);
       transform: scale(1.05);
     }
 
@@ -360,7 +386,7 @@
       gap: 6px;
     }
     .badge {
-      background: rgba(255, 255, 255, 0.05);
+      background: rgba(255, 255, 255, 0.06);
       border: 1px solid var(--glass-border);
       padding: 4px 10px;
       border-radius: 8px;
@@ -368,38 +394,38 @@
       font-weight: 600;
       font-family: 'JetBrains Mono', monospace;
     }
-    .badge.pop { color: #60A5FA; border-color: rgba(96, 165, 250, 0.2); }
-    .badge.den { color: #34D399; border-color: rgba(52, 211, 153, 0.2); }
-    .badge.hdi { color: var(--sunset-amber); border-color: rgba(217, 119, 6, 0.2); }
-    .badge.crime { color: #F87171; border-color: rgba(248, 113, 113, 0.2); }
-    .badge.gdp { color: #C084FC; border-color: rgba(192, 132, 252, 0.2); }
-    .badge.global { background: rgba(59, 130, 246, 0.12); color: #93C5FD; border-color: rgba(59, 130, 246, 0.3); }
+    .badge.pop { color: #FCA5A5; border-color: rgba(248, 113, 113, 0.28); }
+    .badge.den { color: #6EE7B7; border-color: rgba(52, 211, 153, 0.28); }
+    .badge.hdi { color: #FCD34D; border-color: rgba(251, 191, 36, 0.3); }
+    .badge.crime { color: #FDA4AF; border-color: rgba(244, 63, 94, 0.28); }
+    .badge.gdp { color: #FDE68A; border-color: rgba(253, 230, 138, 0.28); }
+    .badge.global { background: rgba(220, 38, 38, 0.16); color: #FECACA; border-color: rgba(248, 113, 113, 0.35); }
 
     .detail {
       font-size: 0.88rem;
-      background: rgba(0, 0, 0, 0.2);
+      background: rgba(5, 14, 10, 0.35);
       padding: 10px 12px;
       border-radius: 10px;
-      border: 1px solid rgba(255,255,255,0.03);
+      border: 1px solid rgba(254, 243, 199, 0.05);
     }
     .detail strong {
       display: block;
       font-size: 0.7rem;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: var(--sunset-amber);
+      color: #FBBF24;
       margin-bottom: 3px;
       font-weight: 700;
     }
-    .detail p { color: #E2E8F0; line-height: 1.45; }
+    .detail p { color: #F1F5F9; line-height: 1.45; }
 
     /* Customization Box inside Remembered Cards (2026-2027 Focus) */
     .remember-custom-box {
       margin-top: auto;
       padding: 14px;
-      border-top: 1px solid var(--glass-border-amber);
+      border-top: 1px solid rgba(251, 191, 36, 0.35);
       font-size: 0.82rem;
-      background: linear-gradient(to bottom, rgba(27, 59, 43, 0.2), rgba(0, 0, 0, 0.35));
+      background: linear-gradient(to bottom, rgba(153, 27, 27, 0.22), rgba(5, 22, 14, 0.45));
       margin: 8px -18px -16px -18px;
       border-bottom-left-radius: var(--radius);
       border-bottom-right-radius: var(--radius);
@@ -413,7 +439,7 @@
     }
     .custom-row select, .custom-row input[type="date"] {
       padding: 8px 10px;
-      background: rgba(15, 23, 34, 0.9);
+      background: rgba(10, 22, 16, 0.92);
       border: 1px solid var(--glass-border);
       border-radius: 8px;
       font-size: 0.8rem;
@@ -421,11 +447,11 @@
       min-height: 38px;
       outline: none;
     }
-    .custom-row select option { background: #121A24; color: white; }
+    .custom-row select option { background: #0E1D16; color: white; }
     .bucket-badge {
-      background: rgba(217, 119, 6, 0.18);
-      color: var(--sunset-amber);
-      border: 1px solid rgba(217, 119, 6, 0.4);
+      background: rgba(220, 38, 38, 0.24);
+      color: #FDE68A;
+      border: 1px solid rgba(251, 191, 36, 0.45);
       padding: 3px 8px;
       border-radius: 6px;
       font-size: 0.72rem;
@@ -437,7 +463,7 @@
       background: var(--bg-panel);
       backdrop-filter: blur(16px);
       border: 1px solid var(--glass-border);
-      border-top: 3px solid var(--pine-green);
+      border-top: 3px solid #DC2626;
       border-radius: var(--radius);
       box-shadow: var(--shadow);
       padding: 24px;
@@ -448,12 +474,12 @@
       font-family: 'Cabinet Grotesk', sans-serif;
       font-size: 1.55rem;
       margin-bottom: 6px;
-      color: #fff;
+      color: #FFFBEB;
       display: flex;
       align-items: center;
       gap: 10px;
     }
-    .gps-box h2 i { color: var(--sunset-amber); }
+    .gps-box h2 i { color: #FBBF24; }
     .gps-box p.sub {
       color: var(--text-dim);
       margin-bottom: 20px;
@@ -471,19 +497,19 @@
       flex: 1;
       width: 100%;
       padding: 14px 18px;
-      background: rgba(0, 0, 0, 0.35);
+      background: rgba(5, 14, 10, 0.45);
       border: 1px solid var(--glass-border);
       border-radius: 12px;
       font-size: 16px;
       color: white;
       min-height: 50px;
     }
-    .gps-form input:focus { outline: none; border-color: var(--sunset-amber); box-shadow: 0 0 0 3px var(--sunset-amber-glow); }
+    .gps-form input:focus { outline: none; border-color: #FBBF24; box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.28); }
     
     .btn {
-      background: linear-gradient(135deg, var(--pine-green), var(--muskoka-lake));
-      color: #fff;
-      border: 1px solid rgba(255,255,255,0.2);
+      background: linear-gradient(135deg, #15803D, #14532D);
+      color: #FFFBEB;
+      border: 1px solid rgba(251, 191, 36, 0.35);
       padding: 12px 22px;
       border-radius: 12px;
       font-weight: 700;
@@ -498,11 +524,11 @@
       gap: 10px;
       box-shadow: var(--shadow-green);
     }
-    .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(27, 59, 43, 0.5); }
-    .btn.secondary { background: linear-gradient(135deg, #2563EB, #1D4ED8); box-shadow: 0 8px 25px rgba(37, 99, 235, 0.3); }
-    .btn.secondary:hover { box-shadow: 0 8px 25px rgba(37, 99, 235, 0.5); }
-    .btn.outline { background: transparent; border: 1px solid var(--sunset-amber); color: #fff; box-shadow: none; }
-    .btn.outline:hover { background: var(--sunset-amber); color: #000; }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(21, 128, 61, 0.5); }
+    .btn.secondary { background: linear-gradient(135deg, #DC2626, #991B1B); box-shadow: 0 8px 25px rgba(220, 38, 38, 0.35); }
+    .btn.secondary:hover { box-shadow: 0 8px 25px rgba(220, 38, 38, 0.55); }
+    .btn.outline { background: transparent; border: 1px solid #FBBF24; color: #FFFBEB; box-shadow: none; }
+    .btn.outline:hover { background: #FBBF24; color: #052E16; }
 
     .loading {
       text-align: center;
@@ -511,8 +537,9 @@
     }
     .spinner {
       width: 40px; height: 40px;
-      border: 3px solid rgba(255,255,255,0.1);
-      border-top-color: var(--sunset-amber);
+      border: 3px solid rgba(255,255,255,0.12);
+      border-top-color: #DC2626;
+      border-right-color: #FBBF24;
       border-radius: 50%;
       animation: spin 0.8s linear infinite;
       margin: 0 auto 12px;
@@ -520,13 +547,13 @@
     @keyframes spin { to { transform: rotate(360deg); } }
 
     .disclaimer {
-      background: rgba(217, 119, 6, 0.1);
-      border-left: 4px solid var(--sunset-amber);
+      background: rgba(220, 38, 38, 0.14);
+      border-left: 4px solid #FBBF24;
       padding: 12px 16px;
       border-radius: 0 10px 10px 0;
       font-size: 0.82rem;
       margin-top: 14px;
-      color: #FDE68A;
+      color: #FEF3C7;
     }
 
     /* Thumb Tab (2026-2027 Edition) */
@@ -534,15 +561,15 @@
       background: var(--bg-panel);
       backdrop-filter: blur(16px);
       border: 1px solid var(--glass-border);
-      border-top: 3px solid var(--sunset-amber);
+      border-top: 3px solid #FBBF24;
       border-radius: var(--radius);
       box-shadow: var(--shadow);
       padding: 24px;
       max-width: 100%;
       margin: 0 auto;
     }
-    .thumb-box h2 { font-family: 'Cabinet Grotesk', sans-serif; color: #fff; margin-bottom: 8px; font-size: 1.55rem; display: flex; align-items: center; gap: 10px; }
-    .thumb-box h2 i { color: var(--sunset-amber); }
+    .thumb-box h2 { font-family: 'Cabinet Grotesk', sans-serif; color: #FFFBEB; margin-bottom: 8px; font-size: 1.55rem; display: flex; align-items: center; gap: 10px; }
+    .thumb-box h2 i { color: #DC2626; }
     .thumb-actions {
       display: flex;
       flex-direction: column;
@@ -563,10 +590,10 @@
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.78rem;
       padding: 14px;
-      background: rgba(0, 0, 0, 0.5);
-      border: 1px solid var(--glass-border);
+      background: rgba(4, 12, 8, 0.65);
+      border: 1px solid rgba(251, 191, 36, 0.25);
       border-radius: 12px;
-      color: #A7F3D0;
+      color: #86EFAC;
       resize: vertical;
       margin-top: 14px;
     }
@@ -576,16 +603,16 @@
       padding: 50px 20px;
       color: var(--text-dim);
     }
-    .empty i { font-size: 3rem; color: var(--sunset-amber); opacity: 0.6; margin-bottom: 14px; display: block; }
+    .empty i { font-size: 3rem; color: #DC2626; opacity: 0.8; margin-bottom: 14px; display: block; }
 
     footer {
       text-align: center;
       padding: 28px 20px;
       font-size: 0.8rem;
       color: var(--text-muted);
-      border-top: 1px solid var(--glass-border);
+      border-top: 1px solid rgba(251, 191, 36, 0.25);
       margin-top: 40px;
-      background: rgba(6, 9, 14, 0.85);
+      background: linear-gradient(180deg, rgba(10, 20, 15, 0.9), rgba(20, 10, 12, 0.94));
     }
   </style>
 </head>
@@ -598,7 +625,7 @@
       <input type="range" id="viewportSlider" min="360" max="1280" value="412" step="4">
       <span id="sliderValue">412px (Moto G Play Ratio Sim)</span>
     </label>
-    <button onclick="resetViewport()" style="background:#111; border:1px solid #333; color:#fff; padding:3px 10px; border-radius:4px; cursor:pointer; font-size:0.7rem;">Reset Full</button>
+    <button onclick="resetViewport()" style="background:#14532D; border:1px solid #FBBF24; color:#FFFBEB; padding:3px 10px; border-radius:4px; cursor:pointer; font-size:0.7rem;">Reset Full</button>
   </div>
 
   <div class="viewport-scaler" id="viewportScaler">
@@ -607,7 +634,7 @@
         <div class="logo">
           <div class="logo-icon">401</div>
           <div>
-            <h1>Route401 <span class="toronto-accent">🌲</span></h1>
+            <h1>Route401 <span class="toronto-accent">🎄</span></h1>
             <span class="subtag">Muskoka &amp; Toronto Matrix v5.0</span>
           </div>
         </div>
@@ -664,7 +691,7 @@
         <div class="grid" id="rememberGrid"></div>
         <div class="empty" id="rememberEmpty" style="display:none;">
           <i><i class="fa-solid fa-map-location-dot"></i></i>
-          <p>No remembered places yet. Click the 🌲 icon on any city card to save it with 2026-2027 notes and folders.</p>
+          <p>No remembered places yet. Click the 🎄 icon on any city card to save it with 2026-2027 notes and folders.</p>
         </div>
       </section>
 
@@ -715,7 +742,7 @@
       scaler.style.maxWidth = val + 'px';
       scaler.style.margin = '0 auto';
       scaler.style.boxShadow = val < 1280 ? '0 0 40px rgba(0,0,0,0.6)' : 'none';
-      scaler.style.background = val < 1280 ? '#050b16' : 'transparent';
+      scaler.style.background = val < 1280 ? '#070E0B' : 'transparent';
       scaler.style.borderRadius = val < 1280 ? '16px' : '0';
       scaler.style.overflow = val < 1280 ? 'hidden' : 'visible';
       sliderVal.textContent = val + 'px (Moto G Play Ratio Sim)';
@@ -754,8 +781,8 @@
       { name: "Halifax", province: "Nova Scotia", country: "Canada", population: 439819, density: 80, employers: "Dalhousie University, Irving Shipbuilding, Nova Scotia Health, Port of Halifax", industries: "Education, Defence/Shipbuilding, Ocean Tech, Tourism", hdi: 0.92, crime: 74.2, gdpPerCapita: "$62,000", totalGdpNum: 27.3, totalGdp: "$27.3B", economy: "Atlantic Canada's largest urban centre; major port and university city.", jobMarket: "Education, shipbuilding, health and ocean industries growing.", importance: "Economic and cultural capital of Atlantic Canada; strategic East Coast port." },
       { name: "St. John's", province: "Newfoundland and Labrador", country: "Canada", population: 110525, density: 248, employers: "Memorial University, provincial government, offshore oil services, health authority", industries: "Oil & Gas Services, Education, Public Administration, Fisheries", hdi: 0.90, crime: 77.0, gdpPerCapita: "$68,000", totalGdpNum: 7.5, totalGdp: "$7.5B", economy: "Provincial capital and service centre for offshore oil and fisheries.", jobMarket: "Oil services, government and education.", importance: "Capital of Newfoundland and Labrador; East Coast energy and cultural hub." },
       { name: "Whitehorse", province: "Yukon", country: "Canada", population: 28201, density: 68, employers: "Territorial Government, Yukon University, mining companies, tourism", industries: "Public Administration, Mining, Tourism, Education", hdi: 0.91, crime: 140.0, gdpPerCapita: "$85,000", totalGdpNum: 2.4, totalGdp: "$2.4B", economy: "Territorial capital; government and mining service centre.", jobMarket: "Public sector and mining-related services dominate.", importance: "Capital of Yukon; northern logistics hub." },
-      { name: "Yellowknife", province: "Northwest Territories", population: 20340, density: 140, employers: "Territorial Government, diamond mines, health authority", industries: "Public Administration, Mining (diamonds), Tourism, Education", hdi: 0.90, crime: 160.0, gdpPerCapita: "$105,000", totalGdpNum: 2.1, totalGdp: "$2.1B", economy: "Territorial capital and diamond-mining service centre.", jobMarket: "Government and mining support; high cost of living.", importance: "Capital of NWT; diamond industry hub." },
-      { name: "Iqaluit", province: "Nunavut", population: 7429, density: 144, employers: "Territorial Government, Nunavut Tunngavik, health services, airlines", industries: "Public Administration, Inuit Organizations, Transportation, Construction", hdi: 0.86, crime: 180.0, gdpPerCapita: "$92,000", totalGdpNum: 0.7, totalGdp: "$0.7B", economy: "Territorial capital; government and air-transportation hub for the eastern Arctic.", jobMarket: "Public sector and construction.", importance: "Capital of Nunavut; primary administrative and air gateway for the eastern Arctic." },
+      { name: "Yellowknife", province: "Northwest Territories", country: "Canada", population: 20340, density: 140, employers: "Territorial Government, diamond mines, health authority", industries: "Public Administration, Mining (diamonds), Tourism, Education", hdi: 0.90, crime: 160.0, gdpPerCapita: "$105,000", totalGdpNum: 2.1, totalGdp: "$2.1B", economy: "Territorial capital and diamond-mining service centre.", jobMarket: "Government and mining support; high cost of living.", importance: "Capital of NWT; diamond industry hub." },
+      { name: "Iqaluit", province: "Nunavut", country: "Canada", population: 7429, density: 144, employers: "Territorial Government, Nunavut Tunngavik, health services, airlines", industries: "Public Administration, Inuit Organizations, Transportation, Construction", hdi: 0.86, crime: 180.0, gdpPerCapita: "$92,000", totalGdpNum: 0.7, totalGdp: "$0.7B", economy: "Territorial capital; government and air-transportation hub for the eastern Arctic.", jobMarket: "Public sector and construction.", importance: "Capital of Nunavut; primary administrative and air gateway for the eastern Arctic." },
 
       // --- CANADIAN LOCATIONS ---
       { name: "Stratford", province: "Ontario", country: "Canada", population: 33232, density: 1195, employers: "Stratford Festival, Festival Hydro, Framingham, public education", industries: "Performing Arts, Tourism, Manufacturing, Agriculture", hdi: 0.91, crime: 44.1, gdpPerCapita: "$64,000", totalGdpNum: 2.1, totalGdp: "$2.1B", economy: "World-renowned cultural destination famous for its annual Shakespearean festival.", jobMarket: "Strong hospitality, culinary arts, tourism, and light manufacturing.", importance: "Cultural jewel of southwestern Ontario and arts tourism powerhouse." },
@@ -815,28 +842,28 @@
       { name: "Madrid", province: "Community of Madrid", country: "Spain", population: 3332000, density: 5400, employers: "Telefónica, Inditex, Santander, BBVA, Iberia", industries: "Banking, Telecommunications, Tourism, Aviation, Media", hdi: 0.94, crime: 31.0, gdpPerCapita: "$48,000", totalGdpNum: 260.0, totalGdp: "$260B", economy: "Dynamic financial and corporate hub of Spain and the primary gateway to Latin America.", jobMarket: "Corporate banking, telecommunications, tourism management, and aviation.", importance: "Capital of Spain and major international business hub." },
       { name: "Buenos Aires", province: "Buenos Aires", country: "Argentina", population: 3120666, density: 13680, employers: "YPF, Mercado Libre, Tenaris, Techint, Aerolíneas Argentinas", industries: "Tech, E-Commerce, Finance, Agriculture Trading, Media", hdi: 0.86, crime: 62.0, gdpPerCapita: "$24,000", totalGdpNum: 320.0, totalGdp: "$320B", economy: "Cultural and economic powerhouse of Argentina; leading regional tech and unicorn hub.", jobMarket: "Software engineering, e-commerce, digital marketing, and financial services.", importance: "Cultural capital of the Southern Cone and major metropolis." },
       { name: "Melbourne", province: "Victoria", country: "Australia", population: 5078000, density: 470, employers: "BHP, Telstra, ANZ Bank, Melbourne University", industries: "Finance, Education, Advanced Manufacturing, Biotech, Arts", hdi: 0.95, crime: 39.0, gdpPerCapita: "$70,000", totalGdpNum: 480.0, totalGdpNum: "$480B", economy: "Cultural and sporting capital of Australia with world-class education and medical research.", jobMarket: "Higher education, biomedical engineering, finance, and creative industries.", importance: "Australia's second-largest city and innovation capital." },
-      { name: "Brussels", province: "Brussels-Capital", country: "Belgium", population: 1218255, density: 7500, employers: "European Commission, NATO, Solvay, Proximus, UCB", industries: "International Diplomacy, European Policy, Pharmaceuticals, Finance", hdi: 0.93, crime: 56.0, gdpPerCapita: "$72,000", totalGdpNum: 160.0, totalGdpNum: "$160B", economy: "The political heart of the European Union and international diplomacy nexus.", jobMarket: "Public policy, legal compliance, international relations, and pharma research.", importance: "De facto capital of the European Union." },
-      { name: "Geneva", province: "Geneva", country: "Switzerland", population: 203856, density: 13000, employers: "CERN, World Health Organization, Rolex, Pictet Bank", industries: "International Organizations, Private Banking, Luxury Watches", hdi: 0.96, crime: 18.0, gdpPerCapita: "$105,000", totalGdpNum: 75.0, totalGdpNum: "$75B", economy: "Global hub for humanitarian affairs, UN agencies, elite private banking, and watchmaking.", jobMarket: "International law, scientific research (CERN), private wealth management.", importance: "World center for global diplomacy and humanitarian governance." },
-      { name: "Warsaw", province: "Masovian Voivodeship", country: "Poland", population: 1863000, density: 3600, employers: "PKN Orlen, PKO Bank Polski, Allegro, Google Warsaw", industries: "Fintech, Business Process Outsourcing, IT Services, Banking", hdi: 0.92, crime: 28.0, gdpPerCapita: "$42,000", totalGdpNum: 145.0, totalGdpNum: "$145B", economy: "Fast-growing Eastern European economic hub with robust IT and financial services growth.", jobMarket: "Software development, shared services, banking, and engineering.", importance: "Economic and political engine of Poland." },
-      { name: "Prague", province: "Prague", country: "Czech Republic", population: 1357326, density: 2700, employers: "Škoda Auto proximity, ČEZ Group, Avast, Erste Bank", industries: "Automotive, Software, Tourism, Precision Engineering", hdi: 0.93, crime: 25.0, gdpPerCapita: "$46,000", totalGdpNum: 110.0, totalGdpNum: "$110B", economy: "Historic Central European capital with thriving tech, automotive, and tourism sectors.", jobMarket: "Software engineering, automotive tech, financial auditing, and heritage tourism.", importance: "Central European commercial and cultural crossroad." },
-      { name: "Helsinki", province: "Uusimaa", country: "Finland", population: 658864, density: 3100, employers: "Nokia, Kone, Supercell, UPM, City of Helsinki", industries: "Telecommunications, Gaming, CleanTech, Maritime Engineering", hdi: 0.95, crime: 29.0, gdpPerCapita: "$65,000", totalGdpNum: 95.0, totalGdpNum: "$95B", economy: "Nordic innovation capital famous for mobile tech, gaming, and sustainable urban design.", jobMarket: "Telecom engineering, mobile game development, cleantech, and public research.", importance: "Capital of Finland and Nordic digital pioneer." },
-      { name: "Lisbon", province: "Lisbon", country: "Portugal", population: 545923, density: 6400, employers: "Web Summit HQ, EDP, Jerónimo Martins, TAP Air Portugal", industries: "Tech Startups, Tourism, Renewable Energy, BPO", hdi: 0.91, crime: 30.0, gdpPerCapita: "$38,000", totalGdpNum: 90.0, totalGdpNum: "$90B", economy: "Thriving Atlantic tech and digital nomad capital bridging Europe and the Americas.", jobMarket: "Tech startup engineering, remote digital services, tourism management.", importance: "Western European tech hub and historic maritime port." },
-      { name: "Bogotá", province: "Cundinamarca", country: "Colombia", population: 7900000, density: 4800, employers: "Ecopetrol, Bancolombia, Avianca, Rappi", industries: "Fintech, Energy, Telecommunications, Manufacturing", hdi: 0.83, crime: 67.0, gdpPerCapita: "$18,000", totalGdpNum: 160.0, totalGdpNum: "$160B", economy: "Andean economic hub and booming startup center for northern South America.", jobMarket: "Software development, energy exploration, retail banking, and logistics.", importance: "Capital of Colombia and growing business capital." },
-      { name: "Santiago", province: "Santiago Metropolitan", country: "Chile", population: 6257000, density: 4700, employers: "CODELCO, LATAM Airlines, Banco de Chile, Falabella", industries: "Mining Finance, Retail, Wine, Tech Services", hdi: 0.86, crime: 45.0, gdpPerCapita: "$28,000", totalGdpNum: 210.0, totalGdpNum: "$210B", economy: "Sophisticated financial center of South America anchored by copper mining wealth.", jobMarket: "Mining engineering, corporate finance, retail logistics, and tech innovation.", importance: "Economic and political capital of Chile." },
-      { name: "Lima", province: "Lima Province", country: "Peru", population: 9674000, density: 3400, employers: "Credicorp, Southern Copper, Antamina, Intercorp", industries: "Mining Finance, Fishing, Agro-Export, Commerce", hdi: 0.81, crime: 71.0, gdpPerCapita: "$16,500", totalGdpNum: 150.0, totalGdpNum: "$150B", economy: "Pacific coast commercial giant driving Peru's mining, agriculture, and financial sectors.", jobMarket: "Mining services, agro-export logistics, banking, and retail.", importance: "Historical and economic capital of Peru." },
-      { name: "Cairo", province: "Cairo Governorate", country: "Egypt", population: 10230000, density: 20000, employers: "National Bank of Egypt, Orascom, Telecom Egypt", industries: "Telecom, Construction, Tourism, Banking, Textiles", hdi: 0.73, crime: 48.0, gdpPerCapita: "$14,000", totalGdpNum: 200.0, totalGdpNum: "$200B", economy: "Historic metropolis and commercial hub of North Africa and the Arab world.", jobMarket: "Telecommunications, civil engineering, tourism, and financial services.", importance: "Cultural and economic heartbeat of Egypt and North Africa." },
-      { name: "Johannesburg", province: "Gauteng", country: "South Africa", population: 5635000, density: 3000, employers: "Standard Bank, Sasol, MTN Group, Anglo American", industries: "Mining Finance, Telecommunications, Retail, Manufacturing", hdi: 0.82, crime: 81.0, gdpPerCapita: "$17,000", totalGdpNum: 170.0, totalGdpNum: "$170B", economy: "The City of Gold; Africa's premier financial, trading, and mining corporate capital.", jobMarket: "Mining finance, telecom engineering, corporate law, and commercial auditing.", importance: "Economic titan of Sub-Saharan Africa." },
-      { name: "Nairobi", province: "Nairobi County", country: "Kenya", population: 5100000, density: 6200, employers: "Safaricom, Equity Bank, Kenya Airways, UN Environment Programme", industries: "Mobile Money (FinTech), Agri-Business, Tech Incubation (Silicon Savannah)", hdi: 0.80, crime: 61.0, gdpPerCapita: "$6,500", totalGdpNum: 65.0, totalGdpNum: "$65B", economy: "East Africa's undisputed tech and financial powerhouse ('Silicon Savannah').", jobMarket: "Fintech engineering, mobile money platforms, NGO management, and agri-trade.", importance: "Commercial and diplomatic capital of East Africa." },
-      { name: "Lagos", province: "Lagos State", country: "Nigeria", population: 15388000, density: 20000, employers: "Dangote Group, MTN Nigeria, First Bank, Flutterwave", industries: "Fintech, Oil & Gas Trading, Entertainment (Nollywood), Shipping", hdi: 0.74, crime: 74.0, gdpPerCapita: "$8,500", totalGdpNum: 140.0, totalGdpNum: "$140B", economy: "Colossal West African commercial engine leading in tech startups, banking, and entertainment.", jobMarket: "Fintech software development, banking, oil trading, and media production.", importance: "Economic capital of Nigeria and demographic giant of Africa." },
-      { name: "Casablanca", province: "Casablanca-Settat", country: "Morocco", population: 3700000, density: 11000, employers: "OCP Group, Attijariwafa Bank, Royal Air Maroc, Maroc Telecom", industries: "Phosphates Mining, Banking, Automotive Manufacturing, Shipping", hdi: 0.70, crime: 49.0, gdpPerCapita: "$10,500", totalGdpNum: 75.0, totalGdpNum: "$75B", economy: "North Africa's premier financial center and bustling commercial port on the Atlantic.", jobMarket: "Banking, automotive engineering, supply chain logistics, and trade.", importance: "Economic and industrial capital of Morocco." },
-      { name: "Doha", province: "Ad Dawhah", country: "Qatar", population: 2382000, density: 1800, employers: "QatarEnergy, Qatar Airways, QNB Group, Al Jazeera", industries: "Liquefied Natural Gas (LNG), Aviation, Banking, Media", hdi: 0.89, crime: 14.0, gdpPerCapita: "$96,000", totalGdpNum: 220.0, totalGdpNum: "$220B", economy: "Extremely wealthy Gulf energy capital fueled by colossal natural gas reserves.", jobMarket: "Energy engineering, aviation management, corporate banking, and media.", importance: "Global energy exporter and diplomatic mediator." },
-      { name: "Riyadh", province: "Riyadh Province", country: "Saudi Arabia", population: 7676000, density: 2500, employers: "Saudi Aramco, SABIC, Al Rajhi Bank, NEOM regional offices", industries: "Petroleum, Finance, Real Estate Megaprojects, Vision 2030 Tech", hdi: 0.87, crime: 21.0, gdpPerCapita: "$65,000", totalGdpNum: 450.0, totalGdpNum: "$450B", economy: "Rapidly modernizing capital of Saudi Arabia undergoing massive economic diversification.", jobMarket: "Civil engineering, energy management, fintech, and management consulting.", importance: "Political and economic command center of the Kingdom." },
-      { name: "Istanbul", province: "Istanbul Province", country: "Turkey", population: 15840000, density: 3000, employers: "Turkish Airlines, Koç Holding, Sabancı Holding, Garanti BBVA", industries: "Global Trade, Manufacturing, Aviation, Tourism, Textiles", hdi: 0.85, crime: 49.0, gdpPerCapita: "$32,000", totalGdpNum: 350.0, totalGdpNum: "$350B", economy: "Transcontinental bridge between Europe and Asia; massive manufacturing and aviation hub.", jobMarket: "Logistics, textile engineering, aviation operations, and international trade.", importance: "Economic and historic metropolis straddling two continents." },
-      { name: "Tel Aviv", province: "Tel Aviv District", country: "Israel", population: 4600000, density: 8500, employers: "Google Israel, Microsoft R&D, Check Point, Teva Pharmaceuticals", industries: "Cybersecurity, AI Tech Startups, Biotech, FinTech", hdi: 0.92, crime: 35.0, gdpPerCapita: "$54,000", totalGdpNum: 210.0, totalGdpNum: "$210B", economy: "The Startup Nation capital; global epicenter for cybersecurity and deep-tech innovation.", jobMarket: "Cybersecurity engineering, AI research, venture capital, and biopharma.", importance: "Global high-tech innovation powerhouse." },
-      { name: "Jakarta", province: "Jakarta", country: "Indonesia", population: 10560000, density: 15300, employers: "Bank Central Asia, Pertamina, GoTo, Telkom Indonesia", industries: "Fintech (Super-Apps), Manufacturing, Commerce, Resources", hdi: 0.81, crime: 51.0, gdpPerCapita: "$16,000", totalGdpNum: 340.0, totalGdpNum: "$340B", economy: "Southeast Asia's largest urban economy; vibrant digital commerce and mobile tech hub.", jobMarket: "Super-app software development, banking, retail supply chain, and manufacturing.", importance: "Economic and political capital of Indonesia." },
-      { name: "Manila", province: "Metro Manila", country: "Philippines", population: 14406000, density: 21000, employers: "SM Investments, Ayala Corporation, BDO Unibank, BPO firms", industries: "Business Process Outsourcing (BPO), Remittance Banking, Retail", hdi: 0.80, crime: 47.0, gdpPerCapita: "$12,000", totalGdpNum: 250.0, totalGdpNum: "$250B", economy: "Global capital of outsourced customer service, IT-enabled services, and retail commerce.", jobMarket: "BPO operations, software coding, banking, and retail management.", importance: "Political and economic center of the Philippines." },
-      { name: "Kuala Lumpur", province: "Federal Territory", country: "Malaysia", population: 8420000, density: 7400, employers: "Petronas, Maybank, Axiata, Tenaga Nasional", industries: "Islamic Finance, Petroleum, Electronics Manufacturing, Tech", hdi: 0.82, crime: 45.0, gdpPerCapita: "$35,000", totalGdpNum: 220.0, totalGdpNum: "$220B", economy: "Dynamic Southeast Asian tiger economy anchored by Islamic finance and electronics manufacturing.", jobMarket: "Islamic banking, semiconductor engineering, corporate finance, and telecom.", importance: "Economic and cultural anchor of Malaysia." },
-      { name: "Taipei", province: "Taipei City", country: "Taiwan", population: 2503000, density: 9700, employers: "TSMC proximity, Foxconn, MediaTek, ASUS, Chunghwa Telecom", industries: "Semiconductors, Electronics Manufacturing, IT Hardware, Biotech", hdi: 0.92, crime: 18.0, gdpPerCapita: "$62,000", totalGdpNum: 380.0, totalGdpNum: "$380B", economy: "Global epicenter of advanced semiconductor fabrication and hardware engineering.", jobMarket: "Chip design, semiconductor manufacturing engineering, and electronics R&D.", importance: "High-tech manufacturing heartbeat of the global digital economy." }
+      { name: "Brussels", province: "Brussels-Capital", country: "Belgium", population: 1218255, density: 7500, employers: "European Commission, NATO, Solvay, Proximus, UCB", industries: "International Diplomacy, European Policy, Pharmaceuticals, Finance", hdi: 0.93, crime: 56.0, gdpPerCapita: "$72,000", totalGdpNum: 160.0, totalGdp: "$160B", economy: "The political heart of the European Union and international diplomacy nexus.", jobMarket: "Public policy, legal compliance, international relations, and pharma research.", importance: "De facto capital of the European Union." },
+      { name: "Geneva", province: "Geneva", country: "Switzerland", population: 203856, density: 13000, employers: "CERN, World Health Organization, Rolex, Pictet Bank", industries: "International Organizations, Private Banking, Luxury Watches", hdi: 0.96, crime: 18.0, gdpPerCapita: "$105,000", totalGdpNum: 75.0, totalGdp: "$75B", economy: "Global hub for humanitarian affairs, UN agencies, elite private banking, and watchmaking.", jobMarket: "International law, scientific research (CERN), private wealth management.", importance: "World center for global diplomacy and humanitarian governance." },
+      { name: "Warsaw", province: "Masovian Voivodeship", country: "Poland", population: 1863000, density: 3600, employers: "PKN Orlen, PKO Bank Polski, Allegro, Google Warsaw", industries: "Fintech, Business Process Outsourcing, IT Services, Banking", hdi: 0.92, crime: 28.0, gdpPerCapita: "$42,000", totalGdpNum: 145.0, totalGdp: "$145B", economy: "Fast-growing Eastern European economic hub with robust IT and financial services growth.", jobMarket: "Software development, shared services, banking, and engineering.", importance: "Economic and political engine of Poland." },
+      { name: "Prague", province: "Prague", country: "Czech Republic", population: 1357326, density: 2700, employers: "Škoda Auto proximity, ČEZ Group, Avast, Erste Bank", industries: "Automotive, Software, Tourism, Precision Engineering", hdi: 0.93, crime: 25.0, gdpPerCapita: "$46,000", totalGdpNum: 110.0, totalGdp: "$110B", economy: "Historic Central European capital with thriving tech, automotive, and tourism sectors.", jobMarket: "Software engineering, automotive tech, financial auditing, and heritage tourism.", importance: "Central European commercial and cultural crossroad." },
+      { name: "Helsinki", province: "Uusimaa", country: "Finland", population: 658864, density: 3100, employers: "Nokia, Kone, Supercell, UPM, City of Helsinki", industries: "Telecommunications, Gaming, CleanTech, Maritime Engineering", hdi: 0.95, crime: 29.0, gdpPerCapita: "$65,000", totalGdpNum: 95.0, totalGdp: "$95B", economy: "Nordic innovation capital famous for mobile tech, gaming, and sustainable urban design.", jobMarket: "Telecom engineering, mobile game development, cleantech, and public research.", importance: "Capital of Finland and Nordic digital pioneer." },
+      { name: "Lisbon", province: "Lisbon", country: "Portugal", population: 545923, density: 6400, employers: "Web Summit HQ, EDP, Jerónimo Martins, TAP Air Portugal", industries: "Tech Startups, Tourism, Renewable Energy, BPO", hdi: 0.91, crime: 30.0, gdpPerCapita: "$38,000", totalGdpNum: 90.0, totalGdp: "$90B", economy: "Thriving Atlantic tech and digital nomad capital bridging Europe and the Americas.", jobMarket: "Tech startup engineering, remote digital services, tourism management.", importance: "Western European tech hub and historic maritime port." },
+      { name: "Bogotá", province: "Cundinamarca", country: "Colombia", population: 7900000, density: 4800, employers: "Ecopetrol, Bancolombia, Avianca, Rappi", industries: "Fintech, Energy, Telecommunications, Manufacturing", hdi: 0.83, crime: 67.0, gdpPerCapita: "$18,000", totalGdpNum: 160.0, totalGdp: "$160B", economy: "Andean economic hub and booming startup center for northern South America.", jobMarket: "Software development, energy exploration, retail banking, and logistics.", importance: "Capital of Colombia and growing business capital." },
+      { name: "Santiago", province: "Santiago Metropolitan", country: "Chile", population: 6257000, density: 4700, employers: "CODELCO, LATAM Airlines, Banco de Chile, Falabella", industries: "Mining Finance, Retail, Wine, Tech Services", hdi: 0.86, crime: 45.0, gdpPerCapita: "$28,000", totalGdpNum: 210.0, totalGdp: "$210B", economy: "Sophisticated financial center of South America anchored by copper mining wealth.", jobMarket: "Mining engineering, corporate finance, retail logistics, and tech innovation.", importance: "Economic and political capital of Chile." },
+      { name: "Lima", province: "Lima Province", country: "Peru", population: 9674000, density: 3400, employers: "Credicorp, Southern Copper, Antamina, Intercorp", industries: "Mining Finance, Fishing, Agro-Export, Commerce", hdi: 0.81, crime: 71.0, gdpPerCapita: "$16,500", totalGdpNum: 150.0, totalGdp: "$150B", economy: "Pacific coast commercial giant driving Peru's mining, agriculture, and financial sectors.", jobMarket: "Mining services, agro-export logistics, banking, and retail.", importance: "Historical and economic capital of Peru." },
+      { name: "Cairo", province: "Cairo Governorate", country: "Egypt", population: 10230000, density: 20000, employers: "National Bank of Egypt, Orascom, Telecom Egypt", industries: "Telecom, Construction, Tourism, Banking, Textiles", hdi: 0.73, crime: 48.0, gdpPerCapita: "$14,000", totalGdpNum: 200.0, totalGdp: "$200B", economy: "Historic metropolis and commercial hub of North Africa and the Arab world.", jobMarket: "Telecommunications, civil engineering, tourism, and financial services.", importance: "Cultural and economic heartbeat of Egypt and North Africa." },
+      { name: "Johannesburg", province: "Gauteng", country: "South Africa", population: 5635000, density: 3000, employers: "Standard Bank, Sasol, MTN Group, Anglo American", industries: "Mining Finance, Telecommunications, Retail, Manufacturing", hdi: 0.82, crime: 81.0, gdpPerCapita: "$17,000", totalGdpNum: 170.0, totalGdp: "$170B", economy: "The City of Gold; Africa's premier financial, trading, and mining corporate capital.", jobMarket: "Mining finance, telecom engineering, corporate law, and commercial auditing.", importance: "Economic titan of Sub-Saharan Africa." },
+      { name: "Nairobi", province: "Nairobi County", country: "Kenya", population: 5100000, density: 6200, employers: "Safaricom, Equity Bank, Kenya Airways, UN Environment Programme", industries: "Mobile Money (FinTech), Agri-Business, Tech Incubation (Silicon Savannah)", hdi: 0.80, crime: 61.0, gdpPerCapita: "$6,500", totalGdpNum: 65.0, totalGdp: "$65B", economy: "East Africa's undisputed tech and financial powerhouse ('Silicon Savannah').", jobMarket: "Fintech engineering, mobile money platforms, NGO management, and agri-trade.", importance: "Commercial and diplomatic capital of East Africa." },
+      { name: "Lagos", province: "Lagos State", country: "Nigeria", population: 15388000, density: 20000, employers: "Dangote Group, MTN Nigeria, First Bank, Flutterwave", industries: "Fintech, Oil & Gas Trading, Entertainment (Nollywood), Shipping", hdi: 0.74, crime: 74.0, gdpPerCapita: "$8,500", totalGdpNum: 140.0, totalGdp: "$140B", economy: "Colossal West African commercial engine leading in tech startups, banking, and entertainment.", jobMarket: "Fintech software development, banking, oil trading, and media production.", importance: "Economic capital of Nigeria and demographic giant of Africa." },
+      { name: "Casablanca", province: "Casablanca-Settat", country: "Morocco", population: 3700000, density: 11000, employers: "OCP Group, Attijariwafa Bank, Royal Air Maroc, Maroc Telecom", industries: "Phosphates Mining, Banking, Automotive Manufacturing, Shipping", hdi: 0.70, crime: 49.0, gdpPerCapita: "$10,500", totalGdpNum: 75.0, totalGdp: "$75B", economy: "North Africa's premier financial center and bustling commercial port on the Atlantic.", jobMarket: "Banking, automotive engineering, supply chain logistics, and trade.", importance: "Economic and industrial capital of Morocco." },
+      { name: "Doha", province: "Ad Dawhah", country: "Qatar", population: 2382000, density: 1800, employers: "QatarEnergy, Qatar Airways, QNB Group, Al Jazeera", industries: "Liquefied Natural Gas (LNG), Aviation, Banking, Media", hdi: 0.89, crime: 14.0, gdpPerCapita: "$96,000", totalGdpNum: 220.0, totalGdp: "$220B", economy: "Extremely wealthy Gulf energy capital fueled by colossal natural gas reserves.", jobMarket: "Energy engineering, aviation management, corporate banking, and media.", importance: "Global energy exporter and diplomatic mediator." },
+      { name: "Riyadh", province: "Riyadh Province", country: "Saudi Arabia", population: 7676000, density: 2500, employers: "Saudi Aramco, SABIC, Al Rajhi Bank, NEOM regional offices", industries: "Petroleum, Finance, Real Estate Megaprojects, Vision 2030 Tech", hdi: 0.87, crime: 21.0, gdpPerCapita: "$65,000", totalGdpNum: 450.0, totalGdp: "$450B", economy: "Rapidly modernizing capital of Saudi Arabia undergoing massive economic diversification.", jobMarket: "Civil engineering, energy management, fintech, and management consulting.", importance: "Political and economic command center of the Kingdom." },
+      { name: "Istanbul", province: "Istanbul Province", country: "Turkey", population: 15840000, density: 3000, employers: "Turkish Airlines, Koç Holding, Sabancı Holding, Garanti BBVA", industries: "Global Trade, Manufacturing, Aviation, Tourism, Textiles", hdi: 0.85, crime: 49.0, gdpPerCapita: "$32,000", totalGdpNum: 350.0, totalGdp: "$350B", economy: "Transcontinental bridge between Europe and Asia; massive manufacturing and aviation hub.", jobMarket: "Logistics, textile engineering, aviation operations, and international trade.", importance: "Economic and historic metropolis straddling two continents." },
+      { name: "Tel Aviv", province: "Tel Aviv District", country: "Israel", population: 4600000, density: 8500, employers: "Google Israel, Microsoft R&D, Check Point, Teva Pharmaceuticals", industries: "Cybersecurity, AI Tech Startups, Biotech, FinTech", hdi: 0.92, crime: 35.0, gdpPerCapita: "$54,000", totalGdpNum: 210.0, totalGdp: "$210B", economy: "The Startup Nation capital; global epicenter for cybersecurity and deep-tech innovation.", jobMarket: "Cybersecurity engineering, AI research, venture capital, and biopharma.", importance: "Global high-tech innovation powerhouse." },
+      { name: "Jakarta", province: "Jakarta", country: "Indonesia", population: 10560000, density: 15300, employers: "Bank Central Asia, Pertamina, GoTo, Telkom Indonesia", industries: "Fintech (Super-Apps), Manufacturing, Commerce, Resources", hdi: 0.81, crime: 51.0, gdpPerCapita: "$16,000", totalGdpNum: 340.0, totalGdp: "$340B", economy: "Southeast Asia's largest urban economy; vibrant digital commerce and mobile tech hub.", jobMarket: "Super-app software development, banking, retail supply chain, and manufacturing.", importance: "Economic and political capital of Indonesia." },
+      { name: "Manila", province: "Metro Manila", country: "Philippines", population: 14406000, density: 21000, employers: "SM Investments, Ayala Corporation, BDO Unibank, BPO firms", industries: "Business Process Outsourcing (BPO), Remittance Banking, Retail", hdi: 0.80, crime: 47.0, gdpPerCapita: "$12,000", totalGdpNum: 250.0, totalGdp: "$250B", economy: "Global capital of outsourced customer service, IT-enabled services, and retail commerce.", jobMarket: "BPO operations, software coding, banking, and retail management.", importance: "Political and economic center of the Philippines." },
+      { name: "Kuala Lumpur", province: "Federal Territory", country: "Malaysia", population: 8420000, density: 7400, employers: "Petronas, Maybank, Axiata, Tenaga Nasional", industries: "Islamic Finance, Petroleum, Electronics Manufacturing, Tech", hdi: 0.82, crime: 45.0, gdpPerCapita: "$35,000", totalGdpNum: 220.0, totalGdp: "$220B", economy: "Dynamic Southeast Asian tiger economy anchored by Islamic finance and electronics manufacturing.", jobMarket: "Islamic banking, semiconductor engineering, corporate finance, and telecom.", importance: "Economic and cultural anchor of Malaysia." },
+      { name: "Taipei", province: "Taipei City", country: "Taiwan", population: 2503000, density: 9700, employers: "TSMC proximity, Foxconn, MediaTek, ASUS, Chunghwa Telecom", industries: "Semiconductors, Electronics Manufacturing, IT Hardware, Biotech", hdi: 0.92, crime: 18.0, gdpPerCapita: "$62,000", totalGdpNum: 380.0, totalGdp: "$380B", economy: "Global epicenter of advanced semiconductor fabrication and hardware engineering.", jobMarket: "Chip design, semiconductor manufacturing engineering, and electronics R&D.", importance: "High-tech manufacturing heartbeat of the global digital economy." }
     ];
 
     // LocalStorage State (2026-2027 Edition)
@@ -905,7 +932,7 @@
     function cardHTML(c, extraBadge = "") {
       const isRem = rememberedMap[c.name] !== undefined;
       const isGlobal = c.country && c.country !== "Canada";
-      const flagIcon = isGlobal ? '🌍 ' : '🌲 ';
+      const flagIcon = isGlobal ? '🌍 ' : '🎄 ';
       const locationSub = `${flagIcon}${c.province ? c.province + ', ' : ''}${c.country}`;
       
       return `
@@ -915,7 +942,7 @@
               <h3>${c.name}</h3>
               <div class="prov">${locationSub}${extraBadge}</div>
             </div>
-            <button class="remember-btn ${isRem ? "remembered" : ""}" title="Remember for 2026-2027" data-name="${c.name}">🌲</button>
+            <button class="remember-btn ${isRem ? "remembered" : ""}" title="Remember for 2026-2027" data-name="${c.name}">🎄</button>
           </div>
           <div class="card-body">
             <div class="meta-row">
@@ -942,7 +969,7 @@
       return `
         <div class="remember-custom-box" onclick="event.stopPropagation()">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
-            <span style="font-weight:700; font-size:0.75rem; color:var(--sunset-amber); font-family:'JetBrains Mono',monospace;">🌲 Saved for 2026-2027 (${data.folder})</span>
+            <span style="font-weight:700; font-size:0.75rem; color:var(--sunset-amber); font-family:'JetBrains Mono',monospace;">🎄 Saved for 2026-2027 (${data.folder})</span>
             ${data.bucketList ? '<span class="bucket-badge">2026-2027 Bucket List</span>' : ''}
           </div>
           <div class="custom-row">
